@@ -9,7 +9,7 @@
 <h5 align="center">
   <code><a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a" title="LinkedIn Profile">💼 LinkedIn</a></code>
   <code><a href="https://x.com/HououinKyo1225" title="X Profile">🐦 X</a></code>
-  <code><a href="https://onkareshwar-sharma-resume.vercel.app/" title="Portfolio">🌐 Portfolio</a></code>
+  <code><a href="https://onkareshwar-sharma.vercel.app/" title="Portfolio">🌐 Portfolio</a></code>
 </h5>
 <br>
 <p align="center">
