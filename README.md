@@ -61,17 +61,7 @@
 <p align="center">
   <div align="center">
     <a href="https://github.com/denvercoder1/github-readme-streak-stats" title="Go to Source">
-      <img align="center" width="390" src="https://streak-stats.demolab.com/?user=OnkarDharma&theme=react&border=61dafb&hide_border=true&timezone=Asia/Kolkata&v=2" alt="OnkarDharma" />
+      <img align="center" width="390" src="https://streak-stats.demolab.com/?user=OnkarDharma&theme=react&border=61dafb&hide_border=true&timezone=Asia/Kolkata&v=3" alt="OnkarDharma" />
     </a>
   </div>
-
-  
 </p>
-
-<hr>
-
-<!--
-**OnkarDharma/OnkarDharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Notes: If your repo cards don't align, shorten your GitHub repo descriptions to 4-5 words for a cleaner look on this template.
--->
