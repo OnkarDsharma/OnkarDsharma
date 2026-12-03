@@ -33,6 +33,7 @@
 <h2 align="center"> Languages & Frameworks & Tools & Abilities </h2>
 <br>
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/white"><img title="Rust" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg"></picture>
   <img title="Python" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img title="C++" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
   <img title="C" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
