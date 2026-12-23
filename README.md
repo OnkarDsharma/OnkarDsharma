@@ -11,16 +11,16 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma" alt="visitors">
 </p>
 
-## 👋 About me
+## About me
 
 I'm **Onkareshwar Sharma** ([@OnkarDsharma](https://github.com/OnkarDsharma)), an **AI & Backend Engineer** and a B.Tech Computer Science & Engineering undergrad at **IIIT Naya Raipur** (2024 – 2028).
-Apart from my usual work I also love contributing across different startups.
+Apart from my usual work I also love **contributing** across different startups.
 
 I post what I'm building on [X](https://x.com/HououinKyo1225). Got a product idea? I'd love to hear about it.
 
-## 💼 Experience
+## Experience
 
-**Software Engineering Intern · Tender Hub**<br>
+**Backend Engineer · Tender Hub**<br>
 Helped build the **Tender Hub** web platform, which brings government tenders together in one place so they're easy to find and follow.
 
 ## 🔓 Open Source Contributions
