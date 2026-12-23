@@ -14,11 +14,9 @@
 ## 👋 About me
 
 I'm **Onkareshwar Sharma** ([@OnkarDsharma](https://github.com/OnkarDsharma)), an **AI & Backend Engineer** and a B.Tech Computer Science & Engineering undergrad at **IIIT Naya Raipur** (2024 – 2028).
+Apart from my usual work I also love contributing across different startups.
 
-- 🤖 I mostly build **AI systems and backend services**, from LLM-powered tools to the APIs and databases behind them.
-- 🔓 I contribute to **open source at fast-growing startups**, mostly **Y Combinator-backed** ones (see below).
-- 🏆 Hackathon and case study competition winner.
-- 🐦 I post what I'm building on [X](https://x.com/HououinKyo1225). Got a product idea? I'd love to hear about it.
+I post what I'm building on [X](https://x.com/HououinKyo1225). Got a product idea? I'd love to hear about it.
 
 ## 💼 Experience
 
