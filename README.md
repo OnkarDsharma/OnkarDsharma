@@ -2,30 +2,40 @@
   <img src="./assets/spiderverse-banner-v2.svg" width="100%" alt="Onkareshwar Sharma — Spider-Verse style animated banner">
 </p>
 
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma">
-
-<h5 align="center">
-  <code><a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a" title="LinkedIn Profile">💼 LinkedIn</a></code>
-  <code><a href="https://x.com/HououinKyo1225" title="X Profile">🐦 X</a></code>
-  <code><a href="https://onkareshwar.space/" title="Portfolio">🌐 Portfolio</a></code>
-</h5>
-<br>
 <p align="center">
-  Hi, I'm Onkareshwar Sharma.
-  <br>
-  <br>
-  🎓 I'm currently pursuing my B.Tech in Computer Science & Engineering at IIIT Naya Raipur (2024 – 2028)
-  <br>
-  🤖 I love building products, be it an AI-powered system, a full stack application, etc. If you have any product/ project idea , I'd love to contribute to it or even just talk to you about it lol.
-  <br>
-  🔓 Enjoy contributing at growing open-source Startups.
-  <br>
-  🏆 Hackathon and Case Study Competitions Winner.
-  <br>
-  I constantly post on X about what I am working on currently, you can check it out if you wanna know what I have been upto lately.
-  <br>
-  📫 How to reach me: <a href="mailto:onkareshwarsharma7om@gmail.com">onkareshwarsharma7om@gmail.com</a>
+  <a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a" title="LinkedIn Profile"><code>💼 LinkedIn</code></a>&nbsp;
+  <a href="https://x.com/HououinKyo1225" title="X Profile"><code>🐦 X</code></a>&nbsp;
+  <a href="https://onkareshwar.space/" title="Portfolio"><code>🌐 Portfolio</code></a>&nbsp;
+  <a href="mailto:onkareshwarsharma7om@gmail.com" title="Email"><code>📫 Email</code></a>
+  <br><br>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma" alt="visitors">
 </p>
+
+## 👋 About me
+
+I'm **Onkareshwar Sharma** ([@OnkarDsharma](https://github.com/OnkarDsharma)), an **AI & Backend Engineer** and a B.Tech Computer Science & Engineering undergrad at **IIIT Naya Raipur** (2024 – 2028).
+
+- 🤖 I mostly build **AI systems and backend services**, from LLM-powered tools to the APIs and databases behind them.
+- 🔓 I contribute to **open source at fast-growing startups**, mostly **Y Combinator-backed** ones (see below).
+- 🏆 Hackathon and case study competition winner.
+- 🐦 I post what I'm building on [X](https://x.com/HououinKyo1225). Got a product idea? I'd love to hear about it.
+
+## 💼 Experience
+
+**Software Engineering Intern · Tender Hub**<br>
+Helped build the **Tender Hub** web platform, which brings government tenders together in one place so they're easy to find and follow.
+
+## 🔓 Open Source Contributions
+
+Contributions to **Y Combinator-backed** startups and other open-source teams:
+
+| Project | What I worked on | PRs |
+| --- | --- | --- |
+| **[GrowthBook](https://github.com/growthbook/growthbook)** · YC<br><sub>Feature flags & experimentation</sub> | ✅ Merged: API endpoint for posting experiment comments ([#6526](https://github.com/growthbook/growthbook/pull/6526)), saved-groups pagination fix ([#6904](https://github.com/growthbook/growthbook/pull/6904)). Also: owner names in experiment API responses, configurable goal-metric limit, owner display names in the [GrowthBook MCP server](https://github.com/growthbook/growthbook-mcp/pull/65) | [View](https://github.com/growthbook/growthbook/pulls?q=is%3Apr+author%3AOnkarDsharma) |
+| **[ParadeDB](https://github.com/paradedb/paradedb)** · YC<br><sub>Search & analytics in Postgres</sub> | `max_expansions` for fuzzy search, across ParadeDB and its [Tantivy fork](https://github.com/paradedb/tantivy/pull/423) (Rust); position fix for `LATERAL unnest … WITH ORDINALITY` in JoinScan | [View](https://github.com/paradedb/paradedb/pulls?q=is%3Apr+author%3AOnkarDsharma) |
+| **[RunAnywhere AI](https://github.com/RunanywhereAI/runanywhere-sdks)** · YC<br><sub>On-device AI SDKs</sub> | ✅ Merged: wired `setLogLevel` / `configureLogging` into the shared logger in the Swift SDK ([#1049](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1049)) | [View](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3AOnkarDsharma) |
+| **[Onyx](https://github.com/onyx-dot-app/onyx)** · YC<br><sub>Open-source AI assistant & enterprise search</sub> | Branch selection for the GitLab connector; API-key permissions in Community Edition | [View](https://github.com/onyx-dot-app/onyx/pulls?q=is%3Apr+author%3AOnkarDsharma) |
+| **[Tenstorrent](https://github.com/tenstorrent/tt-metal)**<br><sub>AI hardware & software stack</sub> | Cleanup of low-level `tt-llk` compute kernels in `tt-metal` (C++) | [View](https://github.com/tenstorrent/tt-metal/pulls?q=is%3Apr+author%3AOnkarDsharma) |
 
 <hr>
 <h2 align="center"> Languages & Frameworks & Tools & Abilities </h2>
