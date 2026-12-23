@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/spiderverse-banner.svg" width="100%" alt="Onkareshwar Sharma — Spider-Verse style animated banner">
+</p>
+
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma">
 
 <h1 align="center">
