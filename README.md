@@ -4,12 +4,6 @@
 
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma">
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hey,+There!+👋;This+is+Onkareshwar+Sharma....;Nice+to+meet+you!&center=true&size=30">
-  </a>
-</h1>
-
 <h5 align="center">
   <code><a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a" title="LinkedIn Profile">💼 LinkedIn</a></code>
   <code><a href="https://x.com/HououinKyo1225" title="X Profile">🐦 X</a></code>
