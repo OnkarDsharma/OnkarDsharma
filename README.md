@@ -62,7 +62,7 @@ Contributions to **Y Combinator-backed** startups and other open-source teams:
   <img title="AWS" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-line.svg">
 </p>
 
-## Projects
+## Things I've Built
 
 | Project | What it is | Built with |
 | --- | --- | --- |
