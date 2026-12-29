@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  🟢 <b>Available for Summer 2027 internships</b>
+</p>
+
+<p align="center">
   <a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
   <a href="https://x.com/HououinKyo1225"><img src="https://img.shields.io/badge/@HououinKyo1225-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
   <a href="https://onkareshwar.space/"><img src="https://img.shields.io/badge/Portfolio-555555?style=flat-square" alt="Portfolio"></a>
