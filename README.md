@@ -18,18 +18,6 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma" alt="visitors">
 </p>
 
-## About me
-
-I'm **Onkareshwar Sharma** ([@OnkarDsharma](https://github.com/OnkarDsharma)), an **AI & Backend Engineer** and a B.Tech Computer Science & Engineering undergrad at **IIIT Naya Raipur** (2024 – 2028).
-Apart from my usual work I also love **contributing** across different startups.
-
-I post what I'm building on [X](https://x.com/HououinKyo1225). Got a product idea? I'd love to hear about it.
-
-## Experience
-
-**Backend Engineer · Tender Hub**<br>
-Helped build the **Tender Hub** web platform, which brings government tenders together in one place so they're easy to find and follow.
-
 ## 🔓 Open Source Contributions
 
 Contributions to **Y Combinator-backed** startups and other open-source teams:
@@ -41,6 +29,11 @@ Contributions to **Y Combinator-backed** startups and other open-source teams:
 | **[ParadeDB](https://github.com/paradedb/paradedb)** · YC<br><sub>Search & analytics in Postgres</sub> | •&nbsp;`max_expansions` option for `pdb.fuzzy` ([#7467](https://github.com/paradedb/paradedb/pull/7467))<br>•&nbsp;`max_expansions` for `FuzzyTermQuery` in the Tantivy fork, Rust ([#423](https://github.com/paradedb/tantivy/pull/423))<br>•&nbsp;Position fix for `LATERAL unnest … WITH ORDINALITY` in JoinScan ([#8181](https://github.com/paradedb/paradedb/pull/8181)) | [View](https://github.com/paradedb/paradedb/pulls?q=is%3Apr+author%3AOnkarDsharma) |
 | **[Onyx](https://github.com/onyx-dot-app/onyx)** · YC<br><sub>Open-source AI assistant & enterprise search</sub> | •&nbsp;Branch selection for the GitLab connector ([#12676](https://github.com/onyx-dot-app/onyx/pull/12676))<br>•&nbsp;API-key permissions in Community Edition ([#15120](https://github.com/onyx-dot-app/onyx/pull/15120)) | [View](https://github.com/onyx-dot-app/onyx/pulls?q=is%3Apr+author%3AOnkarDsharma) |
 | **[Tenstorrent](https://github.com/tenstorrent/tt-metal)**<br><sub>AI hardware & software stack</sub> | •&nbsp;Cleanup of low-level `tt-llk` compute kernels in `tt-metal`, C++ ([#46292](https://github.com/tenstorrent/tt-metal/pull/46292)) | [View](https://github.com/tenstorrent/tt-metal/pulls?q=is%3Apr+author%3AOnkarDsharma) |
+
+## Experience
+
+**Backend Engineer · Tender Hub**<br>
+Helped build the **Tender Hub** web platform, which brings government tenders together in one place so they're easy to find and follow.
 
 <hr>
 <h2 align="center"> Languages & Frameworks & Tools & Abilities </h2>
