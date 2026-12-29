@@ -18,9 +18,7 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma" alt="visitors">
 </p>
 
-## 🔓 Open Source Contributions
-
-Contributions to **Y Combinator-backed** startups and other open-source teams:
+##  Open Source Contributions
 
 | Project | What I worked on | PRs |
 | --- | --- | --- |
