@@ -1,13 +1,20 @@
+<h1 align="center">Onkareshwar Sharma</h1>
+
 <p align="center">
-  <img src="./assets/spiderverse-banner-v2.svg" width="100%" alt="Onkareshwar Sharma — Spider-Verse style animated banner">
+  I build AI systems and the backends behind them,<br>
+  and contribute to the open-source projects of fast-growing startups.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a" title="LinkedIn Profile"><code>💼 LinkedIn</code></a>&nbsp;
-  <a href="https://x.com/HououinKyo1225" title="X Profile"><code>🐦 X</code></a>&nbsp;
-  <a href="https://onkareshwar.space/" title="Portfolio"><code>🌐 Portfolio</code></a>&nbsp;
-  <a href="mailto:onkareshwarsharma7om@gmail.com" title="Email"><code>📫 Email</code></a>
-  <br><br>
+  <sub>B.Tech CSE @ IIIT Naya Raipur · AI &amp; Backend Engineer · Hackathon winner</sub>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/onkareshwar-sharma-b1a40132a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://x.com/HououinKyo1225"><img src="https://img.shields.io/badge/@HououinKyo1225-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://onkareshwar.space/"><img src="https://img.shields.io/badge/Portfolio-555555?style=flat-square" alt="Portfolio"></a>
+  <a href="mailto:onkareshwarsharma7om@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=flat-square" alt="Email"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AOnkarDsharma+is%3Amerged+-user%3AOnkarDsharma"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3AOnkarDsharma%2Bis%3Apr%2Bis%3Amerged%2B-user%3AOnkarDsharma&query=%24.total_count&label=merged%20PRs&color=2ea44f&logo=github&style=flat-square" alt="merged PRs"></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=OnkarDharma.OnkarDharma" alt="visitors">
 </p>
 
